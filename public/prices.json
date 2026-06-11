@@ -3,21 +3,5 @@
     {"name": "Albumin Serum", "aliases": ["Serum Albumin","Blood Albumin","Plasma Albumin","ALB","S.ALB","S/ALB","Alb","Alb S","Sr. Albumin","Sr Alb","Albumin Level"], "price":260},
     {"name": "Albumin/Creatinine Ratio, Urine", "aliases": ["Urine Albumin Creatinine Ratio","Albumin to Creatinine Ratio Urine","Urinary Albumin Creatinine Ratio","ACR","UACR","A/C Ratio","ACR Urine","Urine ACR","Spot Urine ACR","Alb/Cr Ratio","Alb Cr Ratio","Albumin Creatinine Urine","Microalbuminuria Ratio","UAE Ratio"],"price":600},
     {"name": "Aldosterone / PRA Ratio", "aliases": ["Aldosterone to Renin Ratio","Aldosterone Plasma Renin Activity Ratio","ARR","ARR Test","Aldo/PRA","Aldo/Renin Ratio","Aldo PRA","Aldosterone Renin","PRA Ratio","Primary Aldosteronism Screen","Conn's Syndrome Screen"], "price":7300},
-    {"name": "Aldosterone ELISA Serum", "aliases": ["Serum Aldosterone","Aldosterone Serum","Blood Aldosterone","Aldosterone Level","Aldo","S.Aldo","Sr. Aldosterone","Aldosterone ELISA","Aldosterone by ELISA","Aldo Serum","Sr Aldo","Aldosterone (S)"], "price":2550},
-    {"name": , "aliases": [], "price":},
-    {"name": , "aliases": [], "price":},
-    {"name": , "aliases": [], "price":},
-    {"name": , "aliases": [], "price":},
-    {"name": , "aliases": [], "price":},
-    {"name": , "aliases": [], "price":},
-    {"name": , "aliases": [], "price":},
-    {"name": , "aliases": [], "price":},
-    {"name": , "aliases": [], "price":},
-    {"name": , "aliases": [], "price":},
-    {"name": , "aliases": [], "price":},
-    {"name": , "aliases": [], "price":},
-    {"name": , "aliases": [], "price":},
-    {"name": , "aliases": [], "price":},
-    {"name": , "aliases": [], "price":},
-
+    {"name": "Aldosterone ELISA Serum", "aliases": ["Serum Aldosterone","Aldosterone Serum","Blood Aldosterone","Aldosterone Level","Aldo","S.Aldo","Sr. Aldosterone","Aldosterone ELISA","Aldosterone by ELISA","Aldo Serum","Sr Aldo","Aldosterone (S)"], "price":2550}
 ]

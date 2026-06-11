@@ -25,3 +25,5 @@ dist-ssr
 *.sw?
 lab-billing-app
 prescription_samples/
+.vercel
+.env*
