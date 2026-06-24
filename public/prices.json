@@ -1,7 +1,1991 @@
 [
-    {"name": "Complete Blood Count", "aliases": ["CBC", "haemogram"], "price":340},
-    {"name": "Albumin Serum", "aliases": ["Serum Albumin","Blood Albumin","Plasma Albumin","ALB","S.ALB","S/ALB","Alb","Alb S","Sr. Albumin","Sr Alb","Albumin Level"], "price":260},
-    {"name": "Albumin/Creatinine Ratio, Urine", "aliases": ["Urine Albumin Creatinine Ratio","Albumin to Creatinine Ratio Urine","Urinary Albumin Creatinine Ratio","ACR","UACR","A/C Ratio","ACR Urine","Urine ACR","Spot Urine ACR","Alb/Cr Ratio","Alb Cr Ratio","Albumin Creatinine Urine","Microalbuminuria Ratio","UAE Ratio"],"price":600},
-    {"name": "Aldosterone / PRA Ratio", "aliases": ["Aldosterone to Renin Ratio","Aldosterone Plasma Renin Activity Ratio","ARR","ARR Test","Aldo/PRA","Aldo/Renin Ratio","Aldo PRA","Aldosterone Renin","PRA Ratio","Primary Aldosteronism Screen","Conn's Syndrome Screen"], "price":7300},
-    {"name": "Aldosterone ELISA Serum", "aliases": ["Serum Aldosterone","Aldosterone Serum","Blood Aldosterone","Aldosterone Level","Aldo","S.Aldo","Sr. Aldosterone","Aldosterone ELISA","Aldosterone by ELISA","Aldo Serum","Sr Aldo","Aldosterone (S)"], "price":2550}
+  {
+    "name": "Complete Blood Count",
+    "aliases": ["CBC", "haemogram"],
+    "price": 340
+  },
+  {
+    "name": "Albumin Serum",
+    "aliases": [
+      "Serum Albumin",
+      "Blood Albumin",
+      "Plasma Albumin",
+      "ALB",
+      "S.ALB",
+      "S/ALB",
+      "Alb",
+      "Alb S",
+      "Sr. Albumin",
+      "Sr Alb",
+      "Albumin Level"
+    ],
+    "price": 260
+  },
+  {
+    "name": "Albumin/Creatinine Ratio, Urine",
+    "aliases": [
+      "Urine Albumin Creatinine Ratio",
+      "Albumin to Creatinine Ratio Urine",
+      "Urinary Albumin Creatinine Ratio",
+      "ACR",
+      "UACR",
+      "A/C Ratio",
+      "ACR Urine",
+      "Urine ACR",
+      "Spot Urine ACR",
+      "Alb/Cr Ratio",
+      "Alb Cr Ratio",
+      "Albumin Creatinine Urine",
+      "Microalbuminuria Ratio",
+      "UAE Ratio"
+    ],
+    "price": 600
+  },
+  {
+    "name": "Aldosterone / PRA Ratio",
+    "aliases": [
+      "Aldosterone to Renin Ratio",
+      "Aldosterone Plasma Renin Activity Ratio",
+      "ARR",
+      "ARR Test",
+      "Aldo/PRA",
+      "Aldo/Renin Ratio",
+      "Aldo PRA",
+      "Aldosterone Renin",
+      "PRA Ratio",
+      "Primary Aldosteronism Screen",
+      "Conn's Syndrome Screen"
+    ],
+    "price": 7300
+  },
+  {
+    "name": "Aldosterone ELISA Serum",
+    "aliases": [
+      "Serum Aldosterone",
+      "Aldosterone Serum",
+      "Blood Aldosterone",
+      "Aldosterone Level",
+      "Aldo",
+      "S.Aldo",
+      "Sr. Aldosterone",
+      "Aldosterone ELISA",
+      "Aldosterone by ELISA",
+      "Aldo Serum",
+      "Sr Aldo",
+      "Aldosterone (S)"
+    ],
+    "price": 2550
+  },
+  {
+    "name": "Alkaline Phosphatase Enzymatic Serum",
+    "aliases": [
+      "ALP",
+      "Alk Phos",
+      "Alkaline Phosphatase",
+      "ALP Serum",
+      "S.ALP",
+      "Sr ALP",
+      "Alkaline Phosphatase Enzymatic",
+      "Alk Phosphatase Serum"
+    ],
+    "price": 280
+  },
+  {
+    "name": "Allergen Individual Micro Organism Aspergillus Fumigatus Fungus",
+    "aliases": [
+      "Aspergillus Fumigatus",
+      "Aspergillus Fumigatus IgE",
+      "Allergen Aspergillus",
+      "Aspergillus Fungus Test",
+      "Aspergillus IgE",
+      "Mold Allergy Aspergillus"
+    ],
+    "price": 1550
+  },
+  {
+    "name": "Allergy Adult Comprehensive Panel",
+    "code": "A0372",
+    "category": "allergy",
+    "aliases": [
+      "Allergy Adult Panel",
+      "Comprehensive Allergy Panel Adult",
+      "Allergy Panel Adult Comprehensive",
+      "Adult Comprehensive Allergy",
+      "Allergy"
+    ],
+    "price": 19000
+  },
+  {
+    "name": "Allergy Adult Panel 3",
+    "code": "A0636",
+    "category": "allergy",
+    "aliases": ["Adult Allergy Panel 3", "Allergy Panel 3", "Allergy Adult 3"],
+    "price": 8500
+  },
+  {
+    "name": "Allergy Comprehensive Panel",
+    "code": "A5702",
+    "category": "allergy",
+    "aliases": [
+      "Comprehensive Allergy Panel",
+      "Allergy Comprehensive",
+      "Allergy Full Panel",
+      "Complete Allergy Panel"
+    ],
+    "price": 16000
+  },
+  {
+    "name": "Allergy Vegetarian Nonvegetarian Panel",
+    "code": "A0370",
+    "category": "allergy",
+    "aliases": [
+      "Allergy Veg Non Veg Panel",
+      "Veg Nonveg Allergy Panel",
+      "Vegetarian Nonvegetarian Allergy",
+      "Allergy Veg Nonveg"
+    ],
+    "price": 17100
+  },
+  {
+    "name": "Allergy Component Testing CRD",
+    "code": "A0680",
+    "category": "allergy",
+    "aliases": [
+      "CRD",
+      "Component Resolved Diagnostics",
+      "Allergy CRD",
+      "Allergy Component Testing"
+    ],
+    "price": 21000
+  },
+  {
+    "name": "Allergy Panel Food Vegetarians Panel",
+    "code": "A0371",
+    "category": "allergy",
+    "aliases": [
+      "Food Allergy Vegetarian Panel",
+      "Allergy Food Veg Panel",
+      "Vegetarian Food Allergy Panel"
+    ],
+    "price": 8500
+  },
+  {
+    "name": "Allergy Screening IgE With Phadiatop Adult",
+    "code": "A0399",
+    "category": "allergy",
+    "aliases": [
+      "Phadiatop Adult",
+      "IgE Phadiatop",
+      "Allergy Screening Phadiatop",
+      "Phadiatop IgE Screening",
+      "Phadiatop Test Adult"
+    ],
+    "price": 1800
+  },
+  {
+    "name": "AMH Premium",
+    "aliases": [
+      "Anti Mullerian Hormone Premium",
+      "AMH Test Premium",
+      "AMH Advanced",
+      "Anti Mullerian Hormone",
+      "AMH Level Premium"
+    ],
+    "price": 3381.525
+  },
+  {
+    "name": "AMH Supreme",
+    "aliases": [
+      "Anti Mullerian Hormone Supreme",
+      "AMH Test Supreme",
+      "AMH Supreme Test",
+      "AMH Premium Supreme"
+    ],
+    "price": 4600
+  },
+  {
+    "name": "AMH Mullerian Inhibiting Substance Serum",
+    "aliases": [
+      "AMH MIS",
+      "AMH",
+      "Mullerian Inhibiting Substance",
+      "MIS Serum",
+      "Anti Mullerian Hormone Serum",
+      "AMH Serum",
+      "Mullerian Inhibiting Factor",
+      "MIF Test"
+    ],
+    "price": 2400
+  },
+  {
+    "name": "Amylase Enzymatic Serum",
+    "aliases": [
+      "Amylase",
+      "Serum Amylase",
+      "S.Amylase",
+      "Sr Amylase",
+      "Amylase Enzymatic",
+      "Blood Amylase",
+      "Amylase Serum"
+    ],
+    "price": 700
+  },
+  {
+    "name": "ANA Blot 18 Antigens Serum",
+    "aliases": [
+      "ANA Blot 18",
+      "ANA Blot",
+      "Anti Nuclear Antibody Blot 18",
+      "ANA 18 Antigens",
+      "ANA Blot Test",
+      "Antinuclear Antibody Blot 18"
+    ],
+    "price": 3800
+  },
+  {
+    "name": "ANA by ELISA Anti Nuclear Antibody Screening Serum",
+    "aliases": [
+      "ANA ELISA",
+      "Anti Nuclear Antibody ELISA",
+      "ANA Screening",
+      "Antinuclear Antibody Screening",
+      "ANA by ELISA",
+      "ANA Test ELISA",
+      "Anti Nuclear Antibody Screening"
+    ],
+    "price": 1050
+  },
+  {
+    "name": "ANA Profile",
+    "aliases": [
+      "Anti Nuclear Antibody Profile",
+      "ANA Full Profile",
+      "Antinuclear Antibody Profile",
+      "ANA Panel",
+      "Anti Nuclear Profile"
+    ],
+    "price": 5500
+  },
+  {
+    "name": "Anaemia Profile Mini",
+    "aliases": [
+      "Anemia Profile Mini",
+      "Anaemia Mini Profile",
+      "Anemia Mini",
+      "Anaemia Profile Small",
+      "Mini Anaemia Panel",
+      "Anemia Panel Mini"
+    ],
+    "price": 2050
+  },
+  {
+    "name": "ANCA by IFA Reflex MPO PR3 Antibodies",
+    "aliases": [
+      "ANCA IFA",
+      "MPO PR3 Antibodies",
+      "Anti Neutrophil Cytoplasmic Antibody",
+      "ANCA Reflex",
+      "MPO PR3",
+      "ANCA MPO PR3",
+      "p-ANCA c-ANCA"
+    ],
+    "price": 2650
+  },
+  {
+    "name": "Androgen Profile",
+    "aliases": [
+      "Androgen Panel",
+      "Male Hormone Profile",
+      "Androgen Hormone Profile",
+      "Testosterone Profile",
+      "Androgen Test Panel"
+    ],
+    "price": 4680
+  },
+  {
+    "name": "Androstenedione A4 Serum",
+    "aliases": [
+      "Androstenedione",
+      "A4 Serum",
+      "Androstenedione Serum",
+      "S.Androstenedione",
+      "Androstenedione A4",
+      "Sr Androstenedione"
+    ],
+    "price": 2200
+  },
+  {
+    "name": "Antenatal Profile II",
+    "aliases": [
+      "Antenatal Profile 2",
+      "Antenatal II",
+      "Ante Natal Profile 2",
+      "Antenatal Panel II",
+      "Pregnancy Profile II",
+      "Antenatal Test Profile 2"
+    ],
+    "price": 3100
+  },
+  {
+    "name": "Antenatal Profile I",
+    "aliases": [
+      "Antenatal Profile 1",
+      "Antenatal I",
+      "Ante Natal Profile 1",
+      "Antenatal Panel I",
+      "Pregnancy Profile I",
+      "Antenatal Test Profile 1",
+      "Antenatal Profile"
+    ],
+    "price": 1700
+  },
+  {
+    "name": "Anti Neutrophil Cytoplasmic Antibody ANCA",
+    "aliases": [
+      "ANCA",
+      "Anti Neutrophil Cytoplasmic Antibody",
+      "ANCA Test",
+      "Antineutrophil Cytoplasmic Antibody",
+      "ANCA Serum",
+      "Anti Neutrophil Antibody"
+    ],
+    "price": 2510
+  },
+  {
+    "name": "Anti Nuclear Antibody by IFA",
+    "aliases": [
+      "ANA",
+      "ANA by IFA",
+      "Anti Nuclear Antibody IFA",
+      "Antinuclear Antibody IFA",
+      "ANA Immunofluorescence",
+      "ANA IF Test"
+    ],
+    "price": 1200
+  },
+  {
+    "name": "Anti Thrombin III Activity Functional Citrated Plasma",
+    "aliases": [
+      "Anti Thrombin III",
+      "AT III",
+      "Antithrombin III",
+      "AT3",
+      "Anti Thrombin Activity",
+      "Antithrombin III Activity",
+      "AT III Functional",
+      "Anti Thrombin III Plasma"
+    ],
+    "price": 4700
+  },
+  {
+    "name": "Any Specimen with Reflex IHC",
+    "aliases": [
+      "Reflex IHC",
+      "IHC Reflex Test",
+      "Immunohistochemistry Reflex",
+      "Specimen Reflex IHC",
+      "IHC Any Specimen"
+    ],
+    "price": 7800
+  },
+  {
+    "name": "APA IgG Phospholipid Antibody Serum",
+    "aliases": [
+      "Anti Phospholipid Antibody IgG",
+      "APA IgG",
+      "Phospholipid Antibody IgG",
+      "APLA IgG",
+      "Anticardiolipin IgG",
+      "APA IgG Serum"
+    ],
+    "price": 1100
+  },
+  {
+    "name": "APA IgM Phospholipid Antibody Serum",
+    "aliases": [
+      "Anti Phospholipid Antibody IgM",
+      "APA IgM",
+      "Phospholipid Antibody IgM",
+      "APLA IgM",
+      "Anticardiolipin IgM",
+      "APA IgM Serum"
+    ],
+    "price": 1170.115
+  },
+  {
+    "name": "APO E Genotyping",
+    "aliases": [
+      "Apolipoprotein E Genotyping",
+      "APOE Genotyping",
+      "APO E Gene Test",
+      "Apolipoprotein E Gene",
+      "APOE Test"
+    ],
+    "price": 26500
+  },
+  {
+    "name": "APTT Activated Partial Thromboplastin Time",
+    "aliases": [
+      "APTT",
+      "Activated Partial Thromboplastin Time",
+      "Partial Thromboplastin Time",
+      "PTT Test",
+      "APTT Test"
+    ],
+    "price": 700
+  },
+  {
+    "name": "Array Feto",
+    "aliases": [
+      "Microarray Fetal",
+      "Fetal Array",
+      "Array Feto Test",
+      "Fetal Microarray",
+      "Chromosomal Microarray Fetal"
+    ],
+    "price": 17000
+  },
+  {
+    "name": "Arthritis Profile",
+    "aliases": [
+      "Arthritis Panel",
+      "Rheumatoid Arthritis Profile",
+      "Arthritis Test Panel",
+      "Arthritis Workup"
+    ],
+    "price": 3230
+  },
+  {
+    "name": "ASMA Smooth Muscle Antibody Serum",
+    "aliases": [
+      "ASMA",
+      "Smooth Muscle Antibody",
+      "Anti Smooth Muscle Antibody",
+      "ASMA Serum",
+      "Smooth Muscle Ab"
+    ],
+    "price": 2235
+  },
+  {
+    "name": "ASO Titre Quantitative Serum",
+    "aliases": [
+      "ASO Titre",
+      "ASO Test",
+      "Antistreptolysin O",
+      "ASO Quantitative",
+      "Antistreptolysin O Titre",
+      "ASLO Test",
+      "ASO Titer"
+    ],
+    "price": 710
+  },
+  {
+    "name": "Aspergillus Broncho Pulmonary Aspergillosis ABPA",
+    "aliases": [
+      "ABPA",
+      "Aspergillus ABPA",
+      "Allergic Bronchopulmonary Aspergillosis",
+      "ABPA Test",
+      "Bronchopulmonary Aspergillosis"
+    ],
+    "price": 3200
+  },
+  {
+    "name": "Asthma Rhinitis Comprehensive",
+    "aliases": [
+      "Asthma Rhinitis Panel",
+      "Asthma Comprehensive",
+      "Rhinitis Comprehensive",
+      "Asthma Rhinitis Test",
+      "Allergic Asthma Rhinitis Panel"
+    ],
+    "price": 12300
+  },
+  {
+    "name": "Autoimmune Encephalitis Panel",
+    "aliases": [
+      "Encephalitis Panel",
+      "Autoimmune Encephalitis Test",
+      "Encephalitis Autoimmune Panel",
+      "AIE Panel"
+    ],
+    "price": 23200
+  },
+  {
+    "name": "Autoimmune Liver Disease Profile 1",
+    "aliases": [
+      "Autoimmune Liver Profile",
+      "Liver Disease Autoimmune Profile",
+      "Autoimmune Liver Disease Panel",
+      "AILD Profile 1",
+      "Liver Autoimmune Profile 1"
+    ],
+    "price": 6100
+  },
+  {
+    "name": "Basic Sugar Check",
+    "aliases": [
+      "Sugar Check",
+      "Basic Glucose Check",
+      "Blood Sugar Check",
+      "Random Sugar Check",
+      "Quick Sugar Test"
+    ],
+    "price": 99
+  },
+  {
+    "name": "BCR-ABL IS International Scale Transcript Fusion Quantification T1170",
+    "aliases": [
+      "BCR ABL IS",
+      "BCR ABL Quantification",
+      "BCR ABL Transcript",
+      "BCR ABL Fusion",
+      "BCR-ABL1 IS",
+      "BCR ABL PCR",
+      "T1170"
+    ],
+    "price": 7550
+  },
+  {
+    "name": "Beta D Glucan Level",
+    "aliases": [
+      "Beta D Glucan",
+      "1,3 Beta D Glucan",
+      "BDG Test",
+      "Beta Glucan Level",
+      "Fungal Beta D Glucan"
+    ],
+    "price": 7500
+  },
+  {
+    "name": "Beta-2-Crosslaps CTx-1 Plasma",
+    "aliases": [
+      "Beta Crosslaps",
+      "CTx-1",
+      "CTx 1 Plasma",
+      "Beta 2 Crosslaps",
+      "CrossLaps Test",
+      "Beta Crosslaps CTx",
+      "C-Telopeptide"
+    ],
+    "price": 2200
+  },
+  {
+    "name": "Beta-2-Glycoprotein IgG Antibody Serum",
+    "aliases": [
+      "Beta 2 Glycoprotein IgG",
+      "B2GP1 IgG",
+      "Beta2 GP1 IgG",
+      "Beta 2 GP IgG Antibody",
+      "Anti Beta2 Glycoprotein IgG"
+    ],
+    "price": 1300
+  },
+  {
+    "name": "Beta-2-Glycoprotein IgM Antibody Serum",
+    "aliases": [
+      "Beta 2 Glycoprotein IgM",
+      "B2GP1 IgM",
+      "Beta2 GP1 IgM",
+      "Beta 2 GP IgM Antibody",
+      "Anti Beta2 Glycoprotein IgM"
+    ],
+    "price": 1300
+  },
+  {
+    "name": "Bicarbonate Biochemical Serum",
+    "aliases": [
+      "Bicarbonate",
+      "HCO3",
+      "Serum Bicarbonate",
+      "S.Bicarbonate",
+      "Bicarbonate Serum",
+      "Sr Bicarbonate"
+    ],
+    "price": 760
+  },
+  {
+    "name": "Bile Acids Total Biochemical Serum",
+    "aliases": [
+      "Bile Acids Total",
+      "Total Bile Acids",
+      "Bile Acid Test",
+      "Serum Bile Acids",
+      "S.Bile Acids",
+      "Bile Acids Serum"
+    ],
+    "price": 2340
+  },
+  {
+    "name": "Bilirubin Total Direct Indirect Serum",
+    "aliases": [
+      "Bilirubin Total",
+      "Bilirubin TDI",
+      "Total Direct Indirect Bilirubin",
+      "Bilirubin Profile",
+      "S.Bilirubin",
+      "Sr Bilirubin",
+      "Bilirubin T/D/I",
+      "Bilirubin Panel"
+    ],
+    "price": 320
+  },
+  {
+    "name": "BK Virus Quantitative Blood",
+    "aliases": [
+      "BK Virus",
+      "BK Virus PCR",
+      "BK Virus Quantitative",
+      "BK Polyomavirus",
+      "BK Virus Blood",
+      "BKV Quantitative",
+      "BKV PCR"
+    ],
+    "price": 6500
+  },
+  {
+    "name": "Bleeding and Clotting Time",
+    "aliases": [
+      "BT CT",
+      "Bleeding Clotting Time",
+      "BT/CT",
+      "Bleeding Time Clotting Time",
+      "BCT Test"
+    ],
+    "price": 300
+  },
+  {
+    "name": "Blood Group ABO and Rh Typing",
+    "aliases": [
+      "Blood Group",
+      "Blood Group Test",
+      "ABO Rh Typing",
+      "Blood Grouping",
+      "ABO and Rh",
+      "Blood Type Test",
+      "Blood Group and Rh Factor"
+    ],
+    "price": 260
+  },
+  {
+    "name": "Bullous Pemphigoid 180 Vesiculobullous Disorders Serum",
+    "aliases": [
+      "Bullous Pemphigoid 180",
+      "BP180",
+      "BP 180 Antibody",
+      "Bullous Pemphigoid Antigen 180",
+      "BP180 Serum"
+    ],
+    "price": 4400
+  },
+  {
+    "name": "Bullous Pemphigoid 230 Vesiculobullous Disorders Serum",
+    "aliases": [
+      "Bullous Pemphigoid 230",
+      "BP230",
+      "BP 230 Antibody",
+      "Bullous Pemphigoid Antigen 230",
+      "BP230 Serum"
+    ],
+    "price": 4500
+  },
+  {
+    "name": "BUN Urea Nitrogen Serum",
+    "aliases": [
+      "BUN",
+      "Blood Urea Nitrogen",
+      "Urea Nitrogen",
+      "S.BUN",
+      "Sr BUN",
+      "BUN Serum",
+      "Blood Urea Nitrogen Serum"
+    ],
+    "price": 260
+  },
+  {
+    "name": "C1 Esterase Inhibitor Serum",
+    "aliases": [
+      "C1 Esterase Inhibitor",
+      "C1 INH",
+      "C1 Esterase Inhibitor Level",
+      "C1q Inhibitor",
+      "C1-INH Serum"
+    ],
+    "price": 3750
+  },
+  {
+    "name": "C3 Complement 3 Serum",
+    "aliases": [
+      "C3 Complement",
+      "Complement C3",
+      "C3 Level",
+      "S.C3",
+      "Sr C3",
+      "C3 Serum"
+    ],
+    "price": 950
+  },
+  {
+    "name": "C4 Complement 4 Serum",
+    "aliases": [
+      "C4 Complement",
+      "Complement C4",
+      "C4 Level",
+      "S.C4",
+      "Sr C4",
+      "C4 Serum"
+    ],
+    "price": 910
+  },
+  {
+    "name": "CA-125 CMIA Serum",
+    "aliases": [
+      "CA 125",
+      "CA125",
+      "Cancer Antigen 125",
+      "CA-125",
+      "CA 125 Tumor Marker",
+      "CA 125 Serum"
+    ],
+    "price": 1550
+  },
+  {
+    "name": "CA-15.3 CMIA Serum",
+    "aliases": [
+      "CA 15.3",
+      "CA15.3",
+      "Cancer Antigen 15.3",
+      "CA-15.3",
+      "CA 15.3 Tumor Marker",
+      "CA 15.3 Serum"
+    ],
+    "price": 1575
+  },
+  {
+    "name": "CA-19.9 CMIA Serum",
+    "aliases": [
+      "CA 19.9",
+      "CA19.9",
+      "Cancer Antigen 19.9",
+      "CA-19.9",
+      "CA 19.9 Tumor Marker",
+      "CA 19.9 Serum"
+    ],
+    "price": 1650
+  },
+  {
+    "name": "Calcitonin Thyrocalcitonin Serum",
+    "aliases": [
+      "Calcitonin",
+      "Thyrocalcitonin",
+      "Calcitonin Serum",
+      "S.Calcitonin",
+      "Sr Calcitonin",
+      "Calcitonin Level"
+    ],
+    "price": 2400
+  },
+  {
+    "name": "Calcium Total Serum",
+    "aliases": [
+      "Calcium Total",
+      "Total Calcium",
+      "S.Calcium",
+      "Sr Calcium",
+      "Calcium Serum",
+      "Serum Calcium",
+      "Ca Total"
+    ],
+    "price": 270
+  },
+  {
+    "name": "Calcium Ionised Serum",
+    "aliases": [
+      "Calcium Ionised",
+      "Ionised Calcium",
+      "Ionized Calcium",
+      "Calcium Ionized Serum",
+      "Free Calcium",
+      "Ca Ionised"
+    ],
+    "price": 700
+  },
+  {
+    "name": "Calculus Stone Analysis by Automated FTIR Kidney Renal Calculus",
+    "aliases": [
+      "Stone Analysis",
+      "Kidney Stone Analysis",
+      "Renal Calculus Analysis",
+      "Calculus Analysis FTIR",
+      "Stone Analysis FTIR",
+      "Kidney Calculus Analysis",
+      "Renal Stone Analysis"
+    ],
+    "price": 1650
+  },
+  {
+    "name": "Calprotectin Stool",
+    "aliases": [
+      "Calprotectin",
+      "Fecal Calprotectin",
+      "Stool Calprotectin",
+      "Faecal Calprotectin",
+      "Calprotectin Test"
+    ],
+    "price": 3200
+  },
+  {
+    "name": "CBC MP ESR Panel",
+    "code": "C5523",
+    "aliases": [
+      "CBC MP ESR",
+      "CBC, MP, ESR",
+      "CBC MP ESR Panel",
+      "Complete Blood Count MP ESR",
+      "CBC Malaria ESR Panel"
+    ],
+    "price": 600
+  },
+  {
+    "name": "CBC ESR",
+    "code": "DL014",
+    "aliases": [
+      "CBC + ESR",
+      "CBC and ESR",
+      "Complete Blood Count ESR",
+      "CBC ESR Combo",
+      "CBC with ESR"
+    ],
+    "price": 440
+  },
+  {
+    "name": "CBC MP",
+    "code": "C5516",
+    "aliases": [
+      "CBC + MP",
+      "CBC and MP",
+      "Complete Blood Count MP",
+      "CBC Malaria Parasite",
+      "CBC with MP"
+    ],
+    "price": 450
+  },
+  {
+    "name": "CCP Antibody Cyclic Citrullinated Peptide Serum",
+    "code": "C0047",
+    "aliases": [
+      "CCP Antibody",
+      "Anti CCP",
+      "Cyclic Citrullinated Peptide",
+      "Anti CCP Antibody",
+      "CCP Test",
+      "Anti-CCP"
+    ],
+    "price": 1750
+  },
+  {
+    "name": "CD4 Counts",
+    "code": "C0053",
+    "aliases": [
+      "CD4 Count",
+      "CD4",
+      "CD4 Cell Count",
+      "T Cell CD4 Count",
+      "CD4 Lymphocyte Count"
+    ],
+    "price": 1400
+  },
+  {
+    "name": "CD4 CD8",
+    "code": "C0054",
+    "aliases": [
+      "CD4/CD8",
+      "CD4 CD8 Ratio",
+      "CD4 CD8 Counts",
+      "T Cell CD4 CD8",
+      "CD4 to CD8 Ratio"
+    ],
+    "price": 2300
+  },
+  {
+    "name": "CD19",
+    "code": "C0063",
+    "aliases": ["CD 19", "CD19 Count", "CD19 B Cell", "B Cell CD19"],
+    "price": 2900
+  },
+  {
+    "name": "CD20",
+    "code": "C0064",
+    "aliases": ["CD 20", "CD20 Count", "CD20 B Cell", "B Cell CD20"],
+    "price": 3050
+  },
+  {
+    "name": "CEA Carcino Embryonic Antigen Serum",
+    "code": "C0078",
+    "aliases": [
+      "CEA",
+      "Carcino Embryonic Antigen",
+      "Carcinoembryonic Antigen",
+      "CEA Tumor Marker",
+      "CEA Serum",
+      "CEA Test"
+    ],
+    "price": 980
+  },
+  {
+    "name": "Ceruloplasmin Copper Oxidase Serum",
+    "code": "C0082",
+    "aliases": [
+      "Ceruloplasmin",
+      "Copper Oxidase",
+      "Ceruloplasmin Serum",
+      "S.Ceruloplasmin",
+      "Sr Ceruloplasmin",
+      "Ceruloplasmin Level"
+    ],
+    "price": 1350
+  },
+  {
+    "name": "Cervical Screening 2 LBC PAP and HPV-DNA",
+    "code": "C0084",
+    "aliases": [
+      "Cervical Screening 2",
+      "LBC PAP HPV DNA",
+      "Pap Smear HPV DNA",
+      "Cervical Screening LBC HPV",
+      "PAP and HPV DNA Test",
+      "Cervical Cancer Screening 2"
+    ],
+    "price": 3500
+  },
+  {
+    "name": "Cholesterol Total Serum",
+    "code": "C0106",
+    "aliases": [
+      "Cholesterol Total",
+      "Total Cholesterol",
+      "S.Cholesterol",
+      "Sr Cholesterol",
+      "Cholesterol Serum",
+      "Serum Cholesterol"
+    ],
+    "price": 270
+  },
+  {
+    "name": "Chromogranin A ELISA Plasma",
+    "code": "C0110",
+    "aliases": [
+      "Chromogranin A",
+      "Chromogranin A ELISA",
+      "CgA Test",
+      "Chromogranin A Plasma",
+      "CgA Level"
+    ],
+    "price": 7300
+  },
+  {
+    "name": "Citrate Urine 24H Spectrophotometry",
+    "code": "C0117",
+    "aliases": [
+      "Citrate Urine 24 Hour",
+      "Urine Citrate",
+      "24 Hour Urine Citrate",
+      "Citrate 24H Urine",
+      "Urinary Citrate"
+    ],
+    "price": 1315.0375
+  },
+  {
+    "name": "CK-MB Mass Serum",
+    "code": "C0124",
+    "aliases": [
+      "CK-MB",
+      "CKMB",
+      "Creatine Kinase MB",
+      "CK MB Mass",
+      "CK-MB Serum",
+      "CKMB Mass"
+    ],
+    "price": 800
+  },
+  {
+    "name": "Clostridium Difficile GDH Reflex Toxin A/B",
+    "code": "C0128",
+    "aliases": [
+      "C Diff GDH Reflex",
+      "Clostridium Difficile Toxin",
+      "C Diff Toxin A/B",
+      "Clostridium GDH Reflex",
+      "C Difficile Test"
+    ],
+    "price": 2500
+  },
+  {
+    "name": "CMV DNA Detection by Real Time PCR Plasma",
+    "code": "C0135",
+    "aliases": [
+      "CMV DNA PCR",
+      "CMV PCR Detection",
+      "Cytomegalovirus DNA PCR",
+      "CMV Real Time PCR",
+      "CMV DNA Plasma"
+    ],
+    "price": 4950
+  },
+  {
+    "name": "CMV Quantitative Viral Load by Real Time PCR Plasma",
+    "code": "C0143",
+    "aliases": [
+      "CMV",
+      "CMV Viral Load",
+      "CMV Quantitative PCR",
+      "Cytomegalovirus Viral Load",
+      "CMV Quantitative",
+      "CMV Load PCR"
+    ],
+    "price": 8500
+  },
+  {
+    "name": "Comprehensive Metabolic Panel",
+    "code": "C5643",
+    "aliases": [
+      "CMP",
+      "Metabolic Panel",
+      "Comprehensive Metabolic",
+      "CMP Panel",
+      "Full Metabolic Panel"
+    ],
+    "price": 5100
+  },
+  {
+    "name": "Chikungunya IgM Antibody Serum",
+    "code": "C0088",
+    "category": "chikungunya",
+    "aliases": [
+      "Chikungunya IgM",
+      "Chikungunya Antibody",
+      "Chikungunya IgM Test",
+      "Chikungunya Serology",
+      "Chikungunya IgM Serum",
+      "Chikungunya"
+    ],
+    "price": 1250
+  },
+  {
+    "name": "Chikungunya RNA Detection by Real Time PCR",
+    "code": "C0369",
+    "category": "chikungunya",
+    "aliases": [
+      "Chikungunya RNA PCR",
+      "Chikungunya Real Time PCR",
+      "Chikungunya RT-PCR Detection",
+      "Chikungunya RNA Test",
+      "Chikungunya PCR RNA"
+    ],
+    "price": 4680
+  },
+  {
+    "name": "Chikungunya RT PCR by Truenat",
+    "code": "C0087",
+    "category": "chikungunya",
+    "aliases": [
+      "Chikungunya Truenat",
+      "Chikungunya RT-PCR Truenat",
+      "Chikungunya PCR Truenat",
+      "Truenat Chikungunya"
+    ],
+    "price": 4800
+  },
+  {
+    "name": "Coomb's Test Direct Antiglobulin Test DAT Automated Blood",
+    "code": "C0151",
+    "aliases": [
+      "Coomb's Test Direct",
+      "Direct Antiglobulin Test",
+      "DAT Test",
+      "Direct Coombs Test",
+      "Coombs Direct",
+      "DAT Automated"
+    ],
+    "price": 680
+  },
+  {
+    "name": "Coomb's Test Indirect Antiglobulin Test IAT Automated Serum",
+    "code": "C0152",
+    "aliases": [
+      "Coomb's Test Indirect",
+      "Indirect Antiglobulin Test",
+      "IAT Test",
+      "Indirect Coombs Test",
+      "Coombs Indirect",
+      "IAT Automated"
+    ],
+    "price": 880.27
+  },
+  {
+    "name": "Copper Urine by Atomic Absorption",
+    "code": "C0154",
+    "aliases": [
+      "Copper Urine",
+      "Urine Copper",
+      "Copper Atomic Absorption",
+      "Copper Urine Test",
+      "Urinary Copper"
+    ],
+    "price": 2400
+  },
+  {
+    "name": "Copper Serum by ICPMS",
+    "code": "C0156",
+    "aliases": [
+      "Copper Serum",
+      "Serum Copper",
+      "S.Copper",
+      "Sr Copper",
+      "Copper ICPMS",
+      "Copper Level Serum"
+    ],
+    "price": 2500
+  },
+  {
+    "name": "Cortisol CLIA Serum 4PM",
+    "code": "C0157_4PM",
+    "aliases": [
+      "Cortisol 4PM",
+      "Cortisol Evening",
+      "Evening Cortisol",
+      "Cortisol 4 PM",
+      "Cortisol CLIA 4PM"
+    ],
+    "price": 880
+  },
+  {
+    "name": "Cortisol CLIA Serum Random",
+    "code": "C0157_R",
+    "aliases": [
+      "Cortisol Random",
+      "Random Cortisol",
+      "Cortisol CLIA Random",
+      "Cortisol Serum Random"
+    ],
+    "price": 900
+  },
+  {
+    "name": "Cortisol CLIA Serum",
+    "code": "C0157",
+    "aliases": [
+      "Cortisol",
+      "Cortisol CLIA",
+      "Serum Cortisol",
+      "S.Cortisol",
+      "Sr Cortisol",
+      "Cortisol Level"
+    ],
+    "price": 850
+  },
+  {
+    "name": "COVI Influenza Virus Panel by Real Time PCR",
+    "code": "F0119",
+    "aliases": [
+      "Covid Influenza Panel",
+      "COVI Influenza PCR",
+      "Covid Flu Panel PCR",
+      "Influenza Covid PCR",
+      "Covid Influenza Virus Panel",
+      "Flu Covid PCR Panel"
+    ],
+    "price": 6400
+  },
+  {
+    "name": "C-Peptide Fasting",
+    "code": "C0163",
+    "aliases": [
+      "C Peptide",
+      "C-Peptide",
+      "Fasting C Peptide",
+      "C Peptide Fasting",
+      "C-Peptide Level"
+    ],
+    "price": 1400
+  },
+  {
+    "name": "CPK Total Serum",
+    "code": "C0165",
+    "aliases": [
+      "CPK",
+      "CPK Total",
+      "Creatine Phosphokinase",
+      "CK Total",
+      "CPK Serum",
+      "Creatine Kinase Total"
+    ],
+    "price": 500
+  },
+  {
+    "name": "Creatinine Serum",
+    "code": "C0169",
+    "aliases": [
+      "Creatinine",
+      "S.Creatinine",
+      "Sr Creatinine",
+      "Serum Creatinine",
+      "Creatinine Level",
+      "Blood Creatinine"
+    ],
+    "price": 270
+  },
+  {
+    "name": "Creatinine Advanced Above 18 Years",
+    "code": "C0337_Adult",
+    "aliases": [
+      "Creatinine Advanced",
+      "Creatinine Adult",
+      "Creatinine Above 18",
+      "Advanced Creatinine Test",
+      "Creatinine Advanced Adult"
+    ],
+    "price": 300
+  },
+  {
+    "name": "CRP C Reactive Protein Serum",
+    "code": "C0170",
+    "aliases": [
+      "CRP",
+      "C Reactive Protein",
+      "CRP Serum",
+      "C-Reactive Protein",
+      "S.CRP",
+      "Sr CRP",
+      "CRP Level"
+    ],
+    "price": 620
+  },
+  {
+    "name": "Culture and Sensitivity Aerobic Bacteria Blood Single Bottle",
+    "code": "C0182",
+    "category": "culture",
+    "aliases": [
+      "Blood Culture",
+      "Culture Sensitivity Blood",
+      "C/S Blood",
+      "Blood C&S",
+      "Blood Culture Single Bottle"
+    ],
+    "price": 1280
+  },
+  {
+    "name": "Culture and Sensitivity Aerobic Bacteria Pus",
+    "code": "C0193",
+    "category": "culture",
+    "aliases": [
+      "Pus Culture",
+      "Culture Sensitivity Pus",
+      "C/S Pus",
+      "Pus C&S",
+      "Pus Culture Sensitivity"
+    ],
+    "price": 1150
+  },
+  {
+    "name": "Culture and Sensitivity Aerobic Bacteria Sputum",
+    "code": "C0196",
+    "category": "culture",
+    "aliases": [
+      "Sputum Culture",
+      "Culture Sensitivity Sputum",
+      "C/S Sputum",
+      "Sputum C&S",
+      "Sputum Culture Sensitivity"
+    ],
+    "price": 1200
+  },
+  {
+    "name": "Culture and Sensitivity Aerobic Bacteria Stool",
+    "code": "C0197",
+    "category": "culture",
+    "aliases": [
+      "Stool Culture",
+      "Culture Sensitivity Stool",
+      "C/S Stool",
+      "Stool C&S",
+      "Stool Culture Sensitivity"
+    ],
+    "price": 1170.115
+  },
+  {
+    "name": "Culture and Sensitivity Aerobic Bacteria Tissue Biopsy",
+    "code": "C0200",
+    "category": "culture",
+    "aliases": [
+      "Tissue Culture",
+      "Biopsy Culture",
+      "Culture Sensitivity Tissue",
+      "C/S Tissue",
+      "Tissue Biopsy Culture"
+    ],
+    "price": 1100
+  },
+  {
+    "name": "Culture and Sensitivity Aerobic Bacteria Urine",
+    "code": "C0202",
+    "category": "culture",
+    "aliases": [
+      "Urine Culture",
+      "Culture Sensitivity Urine",
+      "C/S Urine",
+      "Urine C&S",
+      "Urine Culture Sensitivity"
+    ],
+    "price": 1200
+  },
+  {
+    "name": "Cyclosporine by LCMS Blood",
+    "code": "C0210",
+    "aliases": [
+      "Cyclosporine",
+      "Cyclosporin LCMS",
+      "Cyclosporine Blood",
+      "Cyclosporine Level",
+      "Cyclosporine LCMS Blood"
+    ],
+    "price": 3350
+  },
+  {
+    "name": "Cystatin C Serum",
+    "code": "C0214",
+    "aliases": [
+      "Cystatin C",
+      "Serum Cystatin C",
+      "S.Cystatin C",
+      "Cystatin C Level",
+      "Cystatin C Test"
+    ],
+    "price": 1600
+  },
+  {
+    "name": "DCP Decarboxy Prothrombin PIVKA II",
+    "code": "D0001_DCP",
+    "aliases": [
+      "DCP",
+      "PIVKA II",
+      "Decarboxy Prothrombin",
+      "DCP PIVKA",
+      "PIVKA-II Test",
+      "Des Gamma Carboxyprothrombin"
+    ],
+    "price": 3600
+  },
+  {
+    "name": "D-Dimer Quantitative Plasma",
+    "code": "D0002",
+    "aliases": [
+      "D-Dimer",
+      "D Dimer",
+      "D-Dimer Quant",
+      "D Dimer Plasma",
+      "D-Dimer Test",
+      "D Dimer Quantitative"
+    ],
+    "price": 1700
+  },
+  {
+    "name": "Dengue IgG Antibody",
+    "code": "D0003",
+    "category": "dengue",
+    "aliases": ["Dengue IgG", "Dengue Antibody IgG", "Dengue IgG Test"],
+    "price": 960
+  },
+  {
+    "name": "Dengue IgM Antibody",
+    "code": "D0004",
+    "category": "dengue",
+    "aliases": ["Dengue IgM", "Dengue Antibody IgM", "Dengue IgM Test"],
+    "price": 800
+  },
+  {
+    "name": "Dengue Profile",
+    "code": "D0006",
+    "category": "dengue",
+    "aliases": [
+      "Dengue Panel",
+      "Dengue Full Profile",
+      "Dengue Complete Profile",
+      "Dengue Test Profile"
+    ],
+    "price": 2150
+  },
+  {
+    "name": "Dengue NS1 Antigen Detection Serum",
+    "code": "D0005",
+    "category": "dengue",
+    "aliases": [
+      "Dengue NS1",
+      "NS1 Antigen",
+      "Dengue NS1 Antigen",
+      "NS1 Dengue Test",
+      "Dengue Antigen NS1"
+    ],
+    "price": 800
+  },
+  {
+    "name": "Desmoglein I Antibody Vesiculobullous Disorders Serum",
+    "code": "D0009",
+    "aliases": [
+      "Desmoglein 1",
+      "Desmoglein I",
+      "Anti Desmoglein 1",
+      "DSG1 Antibody",
+      "Desmoglein I Antibody"
+    ],
+    "price": 3200
+  },
+  {
+    "name": "Desmoglein III Antibody Vesiculobullous Disorders Serum",
+    "code": "D0010",
+    "aliases": [
+      "Desmoglein 3",
+      "Desmoglein III",
+      "Anti Desmoglein 3",
+      "DSG3 Antibody",
+      "Desmoglein III Antibody"
+    ],
+    "price": 3200
+  },
+  {
+    "name": "DHEA Dehydroepiandrosterone Serum",
+    "code": "D0017",
+    "aliases": [
+      "DHEA",
+      "Dehydroepiandrosterone",
+      "DHEA Serum",
+      "S.DHEA",
+      "DHEA Level"
+    ],
+    "price": 3100
+  },
+  {
+    "name": "DHEAS Dehydroepiandrosterone Sulphate Serum",
+    "code": "D0018",
+    "aliases": [
+      "DHEAS",
+      "DHEA Sulphate",
+      "DHEA-S",
+      "Dehydroepiandrosterone Sulphate",
+      "DHEAS Serum",
+      "DHEA-S Level"
+    ],
+    "price": 1400
+  },
+  {
+    "name": "DHT Di Hydro Testosterone Serum",
+    "code": "D0019",
+    "aliases": [
+      "DHT",
+      "Dihydrotestosterone",
+      "Di Hydro Testosterone",
+      "DHT Serum",
+      "DHT Level",
+      "S.DHT"
+    ],
+    "price": 2750
+  },
+  {
+    "name": "Diabetes Profile Maxi",
+    "code": "D0021",
+    "aliases": [
+      "Diabetes Maxi",
+      "Diabetes Profile Maxi",
+      "Diabetic Profile Maxi",
+      "Diabetes Panel Maxi",
+      "Diabetes Full Profile"
+    ],
+    "price": 3200
+  },
+  {
+    "name": "Diabetes Type I Profile",
+    "code": "D0061",
+    "aliases": [
+      "Diabetes Type 1 Profile",
+      "Type 1 Diabetes Profile",
+      "T1DM Profile",
+      "Diabetes Type I Panel",
+      "Type I Diabetes Panel"
+    ],
+    "price": 12100
+  },
+  {
+    "name": "DIC Coagulation Profile",
+    "code": "D0023",
+    "aliases": [
+      "DIC Profile",
+      "Coagulation Profile",
+      "DIC Panel",
+      "Disseminated Intravascular Coagulation Profile",
+      "DIC Coagulation Panel"
+    ],
+    "price": 3100
+  },
+  {
+    "name": "Digital X-Ray Chest PA View",
+    "code": "D1806",
+    "aliases": [
+      "Chest X-Ray PA",
+      "X-Ray Chest PA",
+      "CXR PA View",
+      "Chest PA View",
+      "Digital Chest X-Ray",
+      "X-Ray Chest"
+    ],
+    "price": 590.425
+  },
+  {
+    "name": "Dihydropyrimidine Dehydrogenase DPD Gene Mutation Analysis",
+    "code": "D0043",
+    "aliases": [
+      "DPD Gene Mutation",
+      "DPD Test",
+      "Dihydropyrimidine Dehydrogenase",
+      "DPD Mutation Analysis",
+      "DPD Gene Test"
+    ],
+    "price": 7500
+  },
+  {
+    "name": "Dr Bahadur Renal Work Up Profile 1",
+    "code": "B5624",
+    "aliases": [
+      "Renal Work Up Profile 1",
+      "Renal Profile 1",
+      "Bahadur Renal Profile",
+      "Kidney Work Up Profile 1",
+      "Renal Workup 1"
+    ],
+    "price": 1700
+  },
+  {
+    "name": "DNA Double Strand Antibody by IFA Reflex End Point Titre Serum",
+    "code": "D0030",
+    "category": "dsdna",
+    "aliases": [
+      "Anti dsDNA IFA",
+      "dsDNA Antibody IFA",
+      "Double Strand DNA IFA",
+      "Anti DNA IFA Reflex",
+      "dsDNA IFA Titre",
+      "Anti dsDNA",
+      "dsDNA Antibody",
+      "Double Strand DNA Antibody"
+    ],
+    "price": 1900
+  },
+  {
+    "name": "DNA Double Strand Antibody NcX DNA Serum",
+    "code": "D0032",
+    "category": "dsdna",
+    "aliases": [
+      "Anti dsDNA NcX",
+      "dsDNA NcX Antibody",
+      "Double Strand DNA NcX",
+      "dsDNA Serum",
+      "dsDNA NcX"
+    ],
+    "price": 1850
+  },
+  {
+    "name": "Drug Panel Comprehensive 35 Drug",
+    "code": "D8266",
+    "aliases": [
+      "Drug Panel 35",
+      "Comprehensive Drug Panel",
+      "Drug Panel Comprehensive",
+      "35 Drug Panel",
+      "Drug Screen 35"
+    ],
+    "price": 17500
+  },
+  {
+    "name": "Drugs of Abuse Panel 9 Drug",
+    "code": "D0047",
+    "category": "drug_abuse",
+    "aliases": [
+      "Drug Abuse Panel 9",
+      "Drugs of Abuse 9",
+      "Drug Abuse Screen 9",
+      "9 Drug Abuse Panel",
+      "Drug Panel 9"
+    ],
+    "price": 4690
+  },
+  {
+    "name": "Drugs of Abuse Panel 12 Drug",
+    "code": "D0053",
+    "category": "drug_abuse",
+    "aliases": [
+      "Drug Abuse Panel 12",
+      "Drugs of Abuse 12",
+      "Drug Abuse Screen 12",
+      "12 Drug Abuse Panel",
+      "Drug Panel 12"
+    ],
+    "price": 6500
+  },
+  {
+    "name": "Dual Marker Test Reflex Confirmation",
+    "code": "D0039_Reflex",
+    "aliases": [
+      "Dual Marker Test",
+      "Dual Marker Reflex",
+      "Dual Marker Confirmation",
+      "Dual Marker Reflex Test",
+      "Dual Marker"
+    ],
+    "price": 3600
+  },
+  {
+    "name": "E2 Estradiol Serum",
+    "code": "E0004",
+    "aliases": [
+      "Estradiol",
+      "E2",
+      "Estradiol E2",
+      "S.Estradiol",
+      "Sr Estradiol",
+      "Estradiol Serum",
+      "E2 Level"
+    ],
+    "price": 700
+  },
+  {
+    "name": "EBV IgM Antibody to Viral Capsid Antigen VCA Serum",
+    "code": "E0013",
+    "aliases": [
+      "EBV IgM",
+      "EBV VCA IgM",
+      "Epstein Barr IgM",
+      "EBV Antibody IgM",
+      "VCA IgM EBV"
+    ],
+    "price": 1900
+  },
+  {
+    "name": "ECG",
+    "code": "E0078",
+    "aliases": ["ECG02", "Electrocardiogram", "EKG", "ECG Test", "Heart ECG"],
+    "price": 500
+  },
+  {
+    "name": "Electrolytes",
+    "code": "E0021",
+    "aliases": [
+      "Electrolyte Panel",
+      "Serum Electrolytes",
+      "Electrolytes Test",
+      "Na K Cl",
+      "Sodium Potassium Chloride",
+      "Electrolyte Profile"
+    ],
+    "price": 600
+  },
+  {
+    "name": "Epstein-Barr Virus EBV Quantitative PCR",
+    "code": "E0051",
+    "aliases": [
+      "EBV PCR",
+      "EBV Quantitative PCR",
+      "Epstein Barr Virus PCR",
+      "EBV Viral Load",
+      "EBV DNA PCR"
+    ],
+    "price": 6700
+  },
+  {
+    "name": "Erythropoietin CLIA Serum",
+    "code": "E0035",
+    "aliases": [
+      "Erythropoietin",
+      "EPO",
+      "EPO Level",
+      "Erythropoietin Level",
+      "EPO Serum",
+      "S.EPO"
+    ],
+    "price": 2400
+  },
+  {
+    "name": "ESR Automated Blood",
+    "code": "E0038",
+    "aliases": [
+      "ESR",
+      "Erythrocyte Sedimentation Rate",
+      "ESR Blood",
+      "ESR Test",
+      "Sedimentation Rate"
+    ],
+    "price": 200
+  },
+  {
+    "name": "Everolimus Blood by LCMS Method",
+    "code": "E0039",
+    "aliases": [
+      "Everolimus",
+      "Everolimus LCMS",
+      "Everolimus Blood",
+      "Everolimus Level",
+      "Everolimus Drug Level"
+    ],
+    "price": 6200
+  },
+  {
+    "name": "Factor V Leiden Mutant Detection G1691A Mutation Blood",
+    "code": "F0002",
+    "aliases": [
+      "Factor V Leiden",
+      "Factor 5 Leiden",
+      "FVL Mutation",
+      "Factor V Leiden Mutation",
+      "G1691A Mutation",
+      "Factor V Gene Mutation"
+    ],
+    "price": 6200
+  },
+  {
+    "name": "Fasting Glucose Plasma",
+    "code": "G0027",
+    "aliases": [
+      "Fasting Glucose",
+      "FBS",
+      "Fasting Blood Sugar",
+      "Fasting Sugar",
+      "Blood Glucose Fasting",
+      "FBS Test",
+      "Glucose Fasting"
+    ],
+    "price": 90
+  },
+  {
+    "name": "Fecal Elastase",
+    "code": "P0139",
+    "aliases": [
+      "Fecal Elastase Test",
+      "Stool Elastase",
+      "Faecal Elastase",
+      "Pancreatic Elastase Stool",
+      "Elastase Fecal"
+    ],
+    "price": 6900
+  },
+  {
+    "name": "Ferritin Serum",
+    "code": "F0018",
+    "aliases": [
+      "Ferritin",
+      "S.Ferritin",
+      "Sr Ferritin",
+      "Serum Ferritin",
+      "Ferritin Level",
+      "Ferritin Test"
+    ],
+    "price": 1000
+  },
+  {
+    "name": "Fever Panel Multiplex PCR",
+    "code": "F0099",
+    "category": "fever",
+    "aliases": [
+      "Fever Panel PCR",
+      "Multiplex PCR Fever",
+      "Fever Multiplex Panel",
+      "Fever PCR Panel",
+      "Fever Panel"
+    ],
+    "price": 5800
+  },
+  {
+    "name": "Fever Profile 1",
+    "code": "F0021",
+    "category": "fever",
+    "aliases": [
+      "Fever Profile",
+      "Fever Panel 1",
+      "Fever Test Profile 1",
+      "Fever Workup 1"
+    ],
+    "price": 2900
+  },
+  {
+    "name": "Fever Profile Super Maxi",
+    "code": "F5604",
+    "category": "fever",
+    "aliases": [
+      "Fever Profile Maxi",
+      "Fever Super Maxi",
+      "Fever Profile Super Maxi",
+      "Fever Panel Super Maxi"
+    ],
+    "price": 4600
+  },
+  {
+    "name": "Fever Profile Mini",
+    "code": "F0022",
+    "category": "fever",
+    "aliases": [
+      "Fever Mini",
+      "Fever Profile Mini",
+      "Fever Panel Mini",
+      "Fever Test Mini"
+    ],
+    "price": 900
+  },
+  {
+    "name": "Fever Profile Super Mini",
+    "code": "F5606",
+    "category": "fever",
+    "aliases": [
+      "Fever Super Mini",
+      "Fever Profile Super Mini",
+      "Fever Panel Super Mini",
+      "Fever Test Super Mini"
+    ],
+    "price": 2200
+  },
+  {
+    "name": "FLU-XPERT Viral Panel",
+    "code": "I5649",
+    "aliases": [
+      "Flu Xpert Panel",
+      "Influenza Viral Panel",
+      "Flu Viral Panel",
+      "FLU XPERT",
+      "Influenza Xpert Panel"
+    ],
+    "price": 5300
+  },
+  {
+    "name": "FNAC of Other Organ Conventional Method",
+    "code": "F0039",
+    "aliases": [
+      "FNAC",
+      "Fine Needle Aspiration Cytology",
+      "FNAC Conventional",
+      "Fine Needle Aspiration",
+      "FNAC Other Organ"
+    ],
+    "price": 1350
+  },
+  {
+    "name": "Folic Acid CMIA Serum",
+    "code": "F0046",
+    "aliases": [
+      "Folic Acid",
+      "Folate",
+      "Folic Acid Serum",
+      "S.Folic Acid",
+      "Sr Folic Acid",
+      "Folate Level",
+      "Vitamin B9"
+    ],
+    "price": 1400
+  },
+  {
+    "name": "Food Intolerance Vegetarian Panel",
+    "code": "F0112",
+    "category": "food_intolerance",
+    "aliases": [
+      "Food Intolerance Veg Panel",
+      "Vegetarian Food Intolerance",
+      "Food Intolerance Veg",
+      "Food Intolerance Vegetarian"
+    ],
+    "price": 11550
+  },
+  {
+    "name": "Food Intolerance Test",
+    "code": "F0048",
+    "category": "food_intolerance",
+    "aliases": [
+      "Food Intolerance",
+      "Food Sensitivity Test",
+      "Food Allergy Intolerance",
+      "Food Intolerance Panel"
+    ],
+    "price": 18000
+  },
+  {
+    "name": "Free Androgen Index FAI",
+    "code": "F0052",
+    "aliases": [
+      "FAI",
+      "Free Androgen Index",
+      "Androgen Index",
+      "FAI Test",
+      "Free Androgen"
+    ],
+    "price": 3410
+  },
+  {
+    "name": "Fructosamine Biochemical Serum",
+    "code": "F0056",
+    "aliases": [
+      "Fructosamine",
+      "Serum Fructosamine",
+      "S.Fructosamine",
+      "Fructosamine Test",
+      "Fructosamine Level"
+    ],
+    "price": 1210
+  },
+  {
+    "name": "FSH Follicle Stimulating Hormone CMIA Serum",
+    "code": "F0058",
+    "category": "fsh_combo",
+    "aliases": [
+      "FSH",
+      "Follicle Stimulating Hormone",
+      "FSH Serum",
+      "S.FSH",
+      "FSH Level"
+    ],
+    "price": 580
+  },
+  {
+    "name": "FSH LH Prolactin Serum",
+    "code": "F0059",
+    "category": "fsh_combo",
+    "aliases": [
+      "FSH LH Prolactin",
+      "FSH/LH/Prolactin",
+      "FSH LH PRL",
+      "LH FSH Prolactin"
+    ],
+    "price": 1700
+  },
+  {
+    "name": "FSH LH Prolactin Testosterone",
+    "code": "F0060",
+    "category": "fsh_combo",
+    "aliases": [
+      "FSH LH Prolactin Testosterone",
+      "FSH/LH/Prolactin/Testosterone",
+      "FSH LH PRL Testosterone"
+    ],
+    "price": 2100
+  },
+  {
+    "name": "FSH LH Prolactin TSH",
+    "code": "F0061",
+    "category": "fsh_combo",
+    "aliases": [
+      "FSH LH Prolactin TSH",
+      "FSH/LH/Prolactin/TSH",
+      "FSH LH PRL TSH"
+    ],
+    "price": 1700
+  },
+  {
+    "name": "FSH LH Testosterone",
+    "code": "F0062",
+    "category": "fsh_combo",
+    "aliases": ["FSH LH Testosterone", "FSH/LH/Testosterone", "FSH LH Test"],
+    "price": 1460
+  }
 ]

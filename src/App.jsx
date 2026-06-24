@@ -1,12 +1,15 @@
 import { useState } from "react";
 import axios from "axios";
 import UploadBox from "./components/UploadBox";
+import AllergySelector from "./components/AllergySelector";
 import { matchTests } from "./utils/matchTests";
+const [categoryMap, setCategoryMap] = useState({});
 
 function App() {
-  const [selectedImage, setSelectedImage] = useState(null);
   const [matched, setMatched] = useState([]);
   const [unmatched, setUnmatched] = useState([]);
+  const [pendingAllergy, setPendingAllergy] = useState([]);
+  const [allergyTests, setAllergyTests] = useState([]);
   const [total, setTotal] = useState(0);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
@@ -24,18 +27,16 @@ function App() {
   };
 
   const handleImageSelect = async (file) => {
-    setSelectedImage(file);
     setMatched([]);
     setUnmatched([]);
+    setPendingAllergy([]);
     setTotal(0);
     setError(null);
     setLoading(true);
 
     try {
-      // Step 1 — Convert image to Base64
       const base64 = await convertToBase64(file);
 
-      // Step 2 — Send to serverless function
       const response = await axios.post("/api/extract-tests", {
         imageBase64: base64,
         mimeType: file.type,
@@ -43,18 +44,30 @@ function App() {
 
       const extractedTests = response.data.tests;
 
-      // Step 3 — Fetch price list
       const priceResponse = await fetch("/prices.json");
       const priceList = await priceResponse.json();
 
-      // Step 4 — Match tests to prices
-      const { matched, unmatched, total } = matchTests(
+      // Store all allergy tests for the selector dropdown
+      // With this — build a map of all category groups:
+      const categoryMap = {};
+      priceList.forEach((item) => {
+        if (item.category) {
+          if (!categoryMap[item.category]) {
+            categoryMap[item.category] = [];
+          }
+          categoryMap[item.category].push(item);
+        }
+      });
+      setCategoryMap(categoryMap);
+
+      const { matched, unmatched, pendingAllergy, total } = matchTests(
         extractedTests,
         priceList,
       );
 
       setMatched(matched);
       setUnmatched(unmatched);
+      setPendingAllergy(pendingAllergy);
       setTotal(total);
     } catch (err) {
       console.error(err);
@@ -62,6 +75,27 @@ function App() {
     } finally {
       setLoading(false);
     }
+  };
+
+  // Called when operator selects an allergy test
+  const handleAllergySelect = (selectedTest, extractedName) => {
+    // Add selected allergy test to matched list
+    setMatched((prev) => [
+      ...prev,
+      {
+        extractedName: extractedName,
+        matchedName: selectedTest.name,
+        price: selectedTest.price,
+      },
+    ]);
+
+    // Add its price to total
+    setTotal((prev) => prev + selectedTest.price);
+
+    // Remove from pending
+    setPendingAllergy((prev) =>
+      prev.filter((item) => item.extractedName !== extractedName),
+    );
   };
 
   return (
@@ -72,7 +106,7 @@ function App() {
 
       <UploadBox onImageSelect={handleImageSelect} />
 
-      {/* Loading State */}
+      {/* Loading */}
       {loading && (
         <div className="text-center mt-6">
           <p className="text-blue-500 font-medium animate-pulse">
@@ -81,18 +115,30 @@ function App() {
         </div>
       )}
 
-      {/* Error State */}
+      {/* Error */}
       {error && (
         <div className="max-w-lg mx-auto mt-4 p-4 bg-red-50 border border-red-300 rounded-xl">
           <p className="text-red-500">{error}</p>
         </div>
       )}
 
+      {/* Allergy Selector — one card per pending allergy test */}
+      {pendingAllergy.map((item, index) => (
+        <AllergySelector
+          key={index}
+          extractedName={item.extractedName}
+          allergyTests={categoryMap[item.category] || []}
+          onSelect={(selectedTest) =>
+            handleAllergySelect(selectedTest, item.extractedName)
+          }
+        />
+      ))}
+
       {/* Matched Tests */}
       {matched.length > 0 && (
         <div className="max-w-lg mx-auto mt-6 p-6 bg-white rounded-xl shadow-md">
           <h2 className="text-xl font-bold text-gray-700 mb-4">
-            matched Tests
+            Matched Tests
           </h2>
           <ul className="space-y-2">
             {matched.map((item, index) => (
@@ -108,11 +154,22 @@ function App() {
             ))}
           </ul>
 
-          {/* Total */}
-          <div className="mt-4 pt-4 border-t border-gray-200 flex justify-between">
-            <span className="text-xl font-bold text-gray-700">Total</span>
-            <span className="text-xl font-bold text-blue-600">₹{total}</span>
-          </div>
+          {/* Total — only shows when no pending allergy tests remain */}
+          {pendingAllergy.length === 0 && (
+            <div className="mt-4 pt-4 border-t border-gray-200 flex justify-between">
+              <span className="text-xl font-bold text-gray-700">Total</span>
+              <span className="text-xl font-bold text-blue-600">₹{total}</span>
+            </div>
+          )}
+
+          {/* Waiting message if allergy still pending */}
+          {pendingAllergy.length > 0 && (
+            <div className="mt-4 pt-4 border-t border-gray-200">
+              <p className="text-orange-500 text-sm text-center animate-pulse">
+                ⏳ Waiting for allergy test selection...
+              </p>
+            </div>
+          )}
         </div>
       )}
 

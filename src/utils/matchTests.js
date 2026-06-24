@@ -1,17 +1,13 @@
 import Fuse from "fuse.js";
 
 export function matchTests(extractedTests, priceList) {
-  // Build a flat searchable list from all names and aliases
   const searchList = [];
 
   priceList.forEach((item) => {
-    // Add the main name
     searchList.push({
       searchTerm: item.name,
       originalItem: item,
     });
-
-    // Add each alias
     if (item.aliases) {
       item.aliases.forEach((alias) => {
         searchList.push({
@@ -22,33 +18,51 @@ export function matchTests(extractedTests, priceList) {
     }
   });
 
-  // Set up Fuse.js for fuzzy matching
   const fuse = new Fuse(searchList, {
     keys: ["searchTerm"],
-    threshold: 0.3, // 0 = exact match, 1 = match anything
-    includeScore: true, // include how confident the match is
+    threshold: 0.3,
+    includeScore: true,
   });
 
   const matched = [];
   const unmatched = [];
+  const pendingAllergy = []; // ← new: allergy tests waiting for selection
 
   extractedTests.forEach((testName) => {
     const results = fuse.search(testName);
 
     if (results.length > 0) {
       const bestMatch = results[0].item.originalItem;
-      matched.push({
-        extractedName: testName, // what Gemini found
-        matchedName: bestMatch.name, // what we found in database
-        price: bestMatch.price,
-      });
+
+      // If it's an allergy test, send to pending instead of matched
+      if (bestMatch.category) {
+        pendingAllergy.push({
+          extractedName: testName, // what Gemini found
+        });
+      } else {
+        matched.push({
+          extractedName: testName,
+          matchedName: bestMatch.name,
+          price: bestMatch.price,
+        });
+      }
     } else {
-      unmatched.push(testName);
+      // Check if the word "allergy" appears — still trigger selector
+      if (
+        testName.toLowerCase().includes("allergy") ||
+        testName.toLowerCase().includes("chikungunya")
+      ) {
+        pendingAllergy.push({
+          extractedName: testName,
+          category: bestMatch.category, // ← add this
+        });
+      } else {
+        unmatched.push(testName);
+      }
     }
   });
 
-  // Calculate total
   const total = matched.reduce((sum, item) => sum + item.price, 0);
 
-  return { matched, unmatched, total };
+  return { matched, unmatched, pendingAllergy, total };
 }
