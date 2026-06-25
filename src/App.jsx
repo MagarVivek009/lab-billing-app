@@ -3,9 +3,9 @@ import axios from "axios";
 import UploadBox from "./components/UploadBox";
 import AllergySelector from "./components/AllergySelector";
 import { matchTests } from "./utils/matchTests";
-const [categoryMap, setCategoryMap] = useState({});
 
 function App() {
+  const [categoryMap, setCategoryMap] = useState({});
   const [matched, setMatched] = useState([]);
   const [unmatched, setUnmatched] = useState([]);
   const [pendingAllergy, setPendingAllergy] = useState([]);
@@ -58,6 +58,7 @@ function App() {
           categoryMap[item.category].push(item);
         }
       });
+      console.log("categoryMap:", categoryMap); // ← ADD THIS
       setCategoryMap(categoryMap);
 
       const { matched, unmatched, pendingAllergy, total } = matchTests(

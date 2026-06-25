@@ -26,7 +26,7 @@ export function matchTests(extractedTests, priceList) {
 
   const matched = [];
   const unmatched = [];
-  const pendingAllergy = []; // ← new: allergy tests waiting for selection
+  const pendingAllergy = [];
 
   extractedTests.forEach((testName) => {
     const results = fuse.search(testName);
@@ -34,10 +34,11 @@ export function matchTests(extractedTests, priceList) {
     if (results.length > 0) {
       const bestMatch = results[0].item.originalItem;
 
-      // If it's an allergy test, send to pending instead of matched
       if (bestMatch.category) {
+        // ← category is now included ✅
         pendingAllergy.push({
-          extractedName: testName, // what Gemini found
+          extractedName: testName,
+          category: bestMatch.category,
         });
       } else {
         matched.push({
@@ -47,14 +48,31 @@ export function matchTests(extractedTests, priceList) {
         });
       }
     } else {
-      // Check if the word "allergy" appears — still trigger selector
-      if (
-        testName.toLowerCase().includes("allergy") ||
-        testName.toLowerCase().includes("chikungunya")
-      ) {
+      // Word-based fallback when Fuse finds nothing
+      if (testName.toLowerCase().includes("allergy")) {
         pendingAllergy.push({
           extractedName: testName,
-          category: bestMatch.category, // ← add this
+          category: "allergy",
+        });
+      } else if (testName.toLowerCase().includes("chikungunya")) {
+        pendingAllergy.push({
+          extractedName: testName,
+          category: "chikungunya",
+        });
+      } else if (testName.toLowerCase().includes("dengue")) {
+        pendingAllergy.push({
+          extractedName: testName,
+          category: "dengue",
+        });
+      } else if (testName.toLowerCase().includes("culture")) {
+        pendingAllergy.push({
+          extractedName: testName,
+          category: "culture",
+        });
+      } else if (testName.toLowerCase().includes("fever")) {
+        pendingAllergy.push({
+          extractedName: testName,
+          category: "fever",
         });
       } else {
         unmatched.push(testName);
